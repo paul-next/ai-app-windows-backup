@@ -1,4 +1,4 @@
-e0c287fb14ba150802b63814d632e6cd5288b362dddbd5b85c9d4317ebe22bff  chatgpt-x64.msix
-ba462ca52f1640a028cece1ee4fe4dc6f2dbcd8c9ca364a6aa421e77abb19766  claude-desktop-x64.msix
-b09df519e9b550892781d4fecba40e8bf6308be4e0feb68c652448f921213a25  claude-code-2.1.339-x64.exe
-046e192bf216ee99937a2fbfec376446a1aa3fc4983099e5f7b2f037c76b7bee  codex-package-x86_64-pc-windows-msvc.tar.gz
+616b57398349bc3585363302bf6033517cb80a796fa4b2ee545b9415c12f2fd4  chatgpt-x64.msix
+f92221bcb4a8caa5486ef46f45bcb6f1f2ddbe69d194074d80f08f4d16f8bac7  claude-desktop-x64.msix
+3aa9da6362ba934b2fd096415918aab8281aa8c9d0fd03341477de9fbfaf5454  claude-code-2.1.358-x64.exe
+d2a45511115ca306fe7827d55e202af3ac25a200962a6ac4cdbb35a621dcfa8b  codex-package-x86_64-pc-windows-msvc.tar.gz

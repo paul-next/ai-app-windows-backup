@@ -1,13 +1,13 @@
 # Windows AI app backups
 
-These are backups for **64-bit Windows 11**. Windows 10 version 2004 (build 19041) or newer also works. Last checked on December 8, 2026; these copies do not update automatically.
+These are backups for **64-bit Windows 11**. Windows 10 version 2004 (build 19041) or newer also works. Last checked on December 31, 2026; these copies do not update automatically.
 
 | What you want | File | Version | Download size |
 | --- | --- | --- | --- |
-| **Claude desktop app** — the graphical app, including access to Claude Code | [Claude desktop installer](claude-desktop-x64.msix) | 18.35363.2.0 | 308 MiB |
-| **Claude Code CLI** — Claude Code for the command line | [Claude Code executable](claude-code-2.1.339-x64.exe) | 2.1.339 | 285 MiB |
-| **ChatGPT desktop app** — the graphical app, including Codex | [ChatGPT desktop installer](chatgpt-x64.msix) | 26.1201.5006.0 | 694 MiB |
-| **Codex CLI** — Codex for the command line | [Codex CLI package](codex-package-x86_64-pc-windows-msvc.tar.gz) | 0.174.0 | 189 MiB |
+| **Claude desktop app** — the graphical app, including access to Claude Code | [Claude desktop installer](claude-desktop-x64.msix) | 20.12914.0.0 | 312 MiB |
+| **Claude Code CLI** — Claude Code for the command line | [Claude Code executable](claude-code-2.1.358-x64.exe) | 2.1.358 | 313 MiB |
+| **ChatGPT desktop app** — the graphical app, including Codex | [ChatGPT desktop installer](chatgpt-x64.msix) | 26.1218.14179.0 | 816 MiB |
+| **Codex CLI** — Codex for the command line | [Codex CLI package](codex-package-x86_64-pc-windows-msvc.tar.gz) | 0.180.0 | 200 MiB |
 
 Click a link, then click **Download raw file** on the GitHub file page. The desktop files are MSIX installers; open the downloaded file to begin installation. The Claude Code CLI is an executable and needs [Git for Windows](https://git-scm.com/downloads/win). For the Codex CLI, extract the `.tar.gz` archive and run `bin\codex.exe` from PowerShell, keeping the extracted supporting files together.
 
